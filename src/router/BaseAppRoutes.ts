@@ -1,9 +1,12 @@
 import type { RouteRecordRaw } from 'vue-router'
 
+export const DEFAULT_ROUTE_PATH = '/dashboard/overview'
+
 export const asyncRoutes: RouteRecordRaw[] = [
   {
     path: '/dashboard',
     name: 'Dashboard',
+    redirect: DEFAULT_ROUTE_PATH,
     meta: {
       title: '工作台',
       icon: 'solar:widget-5-outline',
@@ -26,6 +29,7 @@ export const asyncRoutes: RouteRecordRaw[] = [
   {
     path: '/memory',
     name: 'Memory',
+    redirect: '/memory/ledger',
     meta: {
       title: '记忆系统',
       icon: 'solar:database-outline',
@@ -54,6 +58,7 @@ export const asyncRoutes: RouteRecordRaw[] = [
   {
     path: '/skills',
     name: 'Skills',
+    redirect: '/skills/runtime',
     meta: {
       title: 'Runtime Skill',
       icon: 'solar:magic-stick-3-outline',
@@ -82,6 +87,7 @@ export const asyncRoutes: RouteRecordRaw[] = [
   {
     path: '/workflow',
     name: 'Workflow',
+    redirect: '/workflow/status',
     meta: {
       title: '工作流守卫',
       icon: 'solar:shield-check-outline',
@@ -110,6 +116,7 @@ export const asyncRoutes: RouteRecordRaw[] = [
   {
     path: '/traces',
     name: 'Traces',
+    redirect: '/traces/list',
     meta: {
       title: 'Runtime Trace',
       icon: 'solar:route-outline',
@@ -132,6 +139,7 @@ export const asyncRoutes: RouteRecordRaw[] = [
   {
     path: '/governance',
     name: 'Governance',
+    redirect: '/governance/policies',
     meta: {
       title: '治理与安全',
       icon: 'solar:settings-minimalistic-outline',
@@ -160,6 +168,7 @@ export const asyncRoutes: RouteRecordRaw[] = [
   {
     path: '/tools',
     name: 'Tools',
+    redirect: '/tools/theme-editor',
     meta: {
       title: '开发工具',
       icon: 'solar:code-square-outline',

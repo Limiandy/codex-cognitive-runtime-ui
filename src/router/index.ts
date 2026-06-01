@@ -1,6 +1,6 @@
 import { createRouter, createWebHistory, type RouteRecordRaw } from 'vue-router'
 import type { App } from 'vue'
-import { asyncRoutes, constantRoutes } from '@/router/BaseAppRoutes.ts'
+import { asyncRoutes, constantRoutes, DEFAULT_ROUTE_PATH } from '@/router/BaseAppRoutes.ts'
 import BasicLayout from '@/layout/BasicLayout.vue'
 
 export type RouteWithoutChildren = Omit<RouteRecordRaw, 'children'> & {
@@ -13,7 +13,7 @@ export const routes: RouteWithoutChildren[] = [
     path: '/',
     name: 'ROOT',
     component: BasicLayout,
-    redirect: '/dashboard/overview',
+    redirect: DEFAULT_ROUTE_PATH,
     meta: {},
     children: asyncRoutes,
   },

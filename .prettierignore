@@ -1,0 +1,11 @@
+**/node_modules/**
+**/dist/**
+**/dist-ssr/**
+**/coverage/**
+**/.cache/**
+**/.vite/**
+**/.vite-temp/**
+**/.temp/**
+**/public/**
+**/docker/supabase/.generated/**
+pnpm-lock.yaml
